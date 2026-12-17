@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en" data-theme="dark" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111820">
+  <meta name="description" content="How Bonjour by Verba Studios stores your French practice, uses Google AdMob and lets you manage your data and privacy choices.">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy policy — Bonjour | Verba Studios</title>
+  <script>
+    try {
+      if (localStorage.getItem('bonjour-policy-theme') === 'light') {
+        document.documentElement.dataset.theme = 'light';
+      }
+    } catch {}
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111820;
+      --surface: #1A2431;
+      --text: #F1F4F9;
+      --muted: #A9B5C6;
+      --line: #344153;
+      --primary: #A9C8F5;
+      --soft: #24364D;
+      --accent: #E7AA91;
+      --header: 78px;
+      --sheet: 1060px;
+    }
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --bg: #F8F7F4;
+      --surface: #FFFFFF;
+      --text: #1D293B;
+      --muted: #5E6B7C;
+      --line: #DFE3E9;
+      --primary: #254A78;
+      --soft: #E9EFF7;
+      --accent: #A94F3B;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: calc(var(--header) + 18px); }
+    body {
+      margin: 0;
+      font: 1rem/1.7 system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      overflow-wrap: anywhere;
+    }
+    .wrap { width: min(var(--sheet), 100% - 72px); margin-inline: auto; }
+    a { color: var(--primary); text-underline-offset: .21em; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; border-radius: 4px; }
+    svg { flex: none; display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .bar { position: sticky; top: 0; z-index: 1; border-bottom: 1px solid var(--line); background: var(--bg); }
+    .bar .wrap, .brand, .toggle, .back, footer, .date { display: flex; align-items: center; }
+    .bar .wrap, footer { justify-content: space-between; gap: 16px; }
+    .bar .wrap { min-height: var(--header); }
+    .brand { gap: 10px; font-size: 1.6rem; font-weight: 650; line-height: 1.25; letter-spacing: -.035em; }
+    .brand img { width: 30px; height: 20px; }
+    .toggle {
+      flex: none;
+      justify-content: center;
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      border-radius: 50%;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--line);
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .toggle:hover { background: var(--soft); }
+    .toggle svg { color: var(--primary); }
+    .toggle .sun { color: var(--accent); }
+    [hidden], [data-theme="light"] .sun, [data-theme="dark"] .moon { display: none; }
+    .mast { padding: clamp(40px, 6vw, 68px) 0 36px; }
+    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    h1, h2, h3, p, ul { margin: 0; }
+    h1 { font-size: clamp(2.55rem, 6vw, 4rem); line-height: 1.12; font-weight: 650; letter-spacing: -.05em; margin: 10px 0 14px; }
+    .date { color: var(--muted); gap: 8px; font-size: .94rem; }
+    .date svg { width: 17px; height: 17px; }
+    .grid { display: grid; align-items: start; grid-template-columns: minmax(0, 1fr) 244px; gap: clamp(44px, 7vw, 96px); }
+    .outline { grid-column: 2; grid-row: 1; position: sticky; top: calc(var(--header) + 35px); max-height: calc(100vh - var(--header) - 60px); overflow: auto; }
+    .outline h2 { font-size: .85rem; font-weight: 650; margin-bottom: 14px; padding-left: 18px; }
+    .outline ol { margin: 0; padding: 0; list-style: none; }
+    .outline a { display: flex; gap: 13px; align-items: baseline; text-decoration: none; padding: 10px 6px 10px 16px; border-left: 2px solid var(--line); font-size: .925rem; line-height: 1.45; color: var(--muted); }
+    .outline a span, .number { font-variant-numeric: tabular-nums; font-size: .8rem; font-weight: 600; }
+    .outline a[aria-current], .outline a:hover { color: var(--primary); border-color: var(--primary); }
+    .outline a[aria-current] { font-weight: 650; }
+    .outline a:focus-visible { outline-offset: -3px; }
+    article { grid-column: 1; grid-row: 1; min-width: 0; }
+    .summary { display: flex; align-items: flex-start; gap: 16px; border-radius: 16px; background: var(--soft); padding: 24px 26px; }
+    .summary svg { color: var(--primary); width: 26px; height: 26px; margin-top: 1px; }
+    .summary h2 { font-size: 1.17rem; line-height: 1.45; letter-spacing: -.014em; margin-bottom: 6px; font-weight: 650; }
+    section { padding-block: 32px; }
+    section + section { border-top: 1px solid var(--line); }
+    section h2 { display: flex; gap: 14px; align-items: baseline; font-size: clamp(1.38rem, 2.55vw, 1.65rem); font-weight: 640; line-height: 1.32; letter-spacing: -.03em; margin-bottom: 13px; }
+    .number { color: var(--primary); letter-spacing: .035em; }
+    h3 { font-weight: 650; font-size: 1.06rem; line-height: 1.45; margin: 22px 0 6px; }
+    p + p, p + ul, ul + p { margin-top: 12px; }
+    ul { padding-inline-start: 1.25em; }
+    li { padding-inline-start: .28em; }
+    li + li { margin-top: 6px; }
+    li::marker { color: var(--primary); }
+    strong { font-weight: 620; }
+    .refs { font-size: .94rem; }
+    .email { display: inline-flex; gap: 9px; align-items: center; font-weight: 600; }
+    footer { margin-top: 22px; padding: 24px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; flex-wrap: wrap; }
+    .back { min-height: 44px; gap: 7px; text-decoration: none; }
+    .back svg { width: 16px; height: 16px; }
+    .back:hover { text-decoration: underline; }
+    @media (max-width: 880px) {
+      .wrap { width: min(690px, 100% - 48px); }
+      .grid { display: flex; flex-direction: column; gap: 0; }
+      .outline { display: none; }
+      .mast { padding: 36px 0 26px; }
+    }
+    @media (max-width: 540px) {
+      :root { --header: 68px; }
+      .wrap { width: calc(100% - 40px); }
+      .brand { font-size: 1.4rem; gap: 6px; }
+      .brand img { width: 27px; height: 18px; }
+      .toggle { width: 44px; height: 44px; }
+      .summary { display: block; padding: 19px; }
+      .summary svg { float: left; margin: 1px 8px 0 0; width: 23px; height: 23px; }
+      .summary h2 { font-size: 1.07rem; margin-bottom: 9px; }
+      section { padding-block: 26px; }
+      section h2 { gap: 10px; }
+      footer { gap: 8px; }
+    }
+    @media (max-width: 345px) {
+      .wrap { width: calc(100% - 32px); }
+      .bar .wrap { gap: 5px; }
+    }
+    @media (max-height: 440px) { .bar { position: static; } }
+    @media print {
+      :root, :root[data-theme] { --bg: #fff; --text: #111; --muted: #333; --soft: #f1f3f5; --line: #ddd; --accent: #333; --primary: #254A78; color-scheme: light; }
+      .bar { position: static; }
+      .toggle, .outline, .back { display: none; }
+      .grid { display: block; }
+      .wrap { width: 100%; }
+      .mast, section, footer { padding: 14px 0; }
+      h2, h3 { break-after: avoid; }
+      body { font-size: 11pt; }
+    }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <div class="brand">Bonjour<img src="data:image/png;base64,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" width="30" height="20" alt=""></div>
+      <button class="toggle" id="theme" type="button" hidden>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.5 4.5l1.8 1.8m11.4 11.4 1.8 1.8m0-15-1.8 1.8M6.3 17.7l-1.8 1.8"/>
+        </svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13.1A9 9 0 0 1 10.9 3 9.1 9.1 0 1 0 21 13.1Z"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="mast">
+      <div class="eyebrow">Verba Studios</div>
+      <h1>Privacy policy</h1>
+      <p class="date">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18"/></svg>
+        <span>Effective <time datetime="2026-12-17">December 17, 2026</time></span>
+      </p>
+    </div>
+    <div class="grid">
+      <nav class="outline" aria-label="Policy sections">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#practice"><span aria-hidden="true">01</span>Learning data</a></li>
+          <li><a href="#ads"><span aria-hidden="true">02</span>Advertising</a></li>
+          <li><a href="#choices"><span aria-hidden="true">03</span>Privacy choices</a></li>
+          <li><a href="#storage"><span aria-hidden="true">04</span>Storage and deletion</a></li>
+          <li><a href="#contact"><span aria-hidden="true">05</span>Support and requests</a></li>
+          <li><a href="#updates"><span aria-hidden="true">06</span>Policy updates</a></li>
+        </ol>
+      </nav>
+      <article aria-label="Bonjour privacy policy">
+        <div class="summary">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3.5 5.3V11c0 5.4 3.7 8.8 8.5 11 4.8-2.2 8.5-5.6 8.5-11V5.3L12 2Z"/><path d="m8.4 11.7 2.5 2.5 4.9-5"/></svg>
+          <div>
+            <h2>Your practice stays on your device</h2>
+            <p>Bonjour is for learners <strong>aged 13 and older</strong>. You can practice offline without an account. When you’re online, Google AdMob may receive device and interaction data to show and measure non-personalized ads.</p>
+          </div>
+        </div>
+        <section id="practice">
+          <h2><span class="number" aria-hidden="true">01</span>Learning data</h2>
+          <p>Bonjour is a French learning app from Verba Studios. The app uses these records on your device to save your progress and schedule reviews.</p>
+          <ul>
+            <li>Verb lists, vocabulary, translations, notes and words you import from CSV files.</li>
+            <li>Practice answers, saved sessions, results and review schedules.</li>
+            <li>Streaks, revival tokens and a record of days restored with a token or a rewarded ad.</li>
+            <li>Settings, including your theme, reminder schedule and when a full-screen ad last opened.</li>
+          </ul>
+          <p>Verba Studios does not keep a server copy of your learning data, sell it or include your vocabulary, notes, answers or practice history in ad requests.</p>
+        </section>
+        <section id="ads">
+          <h2><span class="number" aria-hidden="true">02</span>Advertising</h2>
+          <p>Bonjour uses <strong>Google AdMob</strong>. You may see sponsored cards on Home, Vocabulary and Practice history, or an occasional full-screen ad when you leave session results. Watching a rewarded ad to restore a missed streak day is optional. You can also use a revival token.</p>
+          <p>Bonjour requests <a href="https://support.google.com/admob/answer/7676680?hl=en">non-personalized ads</a>. Google can use context, such as your approximate location, to select an ad. It may still use identifiers to limit repeat ads and measure their performance.</p>
+          <h3>What Google receives</h3>
+          <p>Google’s advertising software automatically collects and shares certain data to deliver ads, measure usage and performance, and detect fraud. The types of data depend on your device, settings and privacy choices.</p>
+          <ul>
+            <li>Your IP address, which can indicate your general location.</li>
+            <li>Device and account identifiers, such as an Android advertising ID or app set ID, when available.</li>
+            <li>App and ad interactions, such as opening the app, tapping an ad or watching a video.</li>
+            <li>Diagnostics, such as crash reports and how long the app takes to start.</li>
+          </ul>
+          <p>Google encrypts this data in transit. Learn more about <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">what the Google Mobile Ads SDK collects</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
+        </section>
+        <section id="choices">
+          <h2><span class="number" aria-hidden="true">03</span>Privacy choices</h2>
+          <h3>Ad privacy</h3>
+          <p>Bonjour checks whether Google’s consent tools allow it to request ads. Depending on your region and the applicable settings, you may see a privacy message. When available, open <strong>Settings → Ad privacy options</strong> in Bonjour to review or change your choices. You can also manage your advertising ID in Android settings.</p>
+          <h3>Practice reminders</h3>
+          <p>Reminders are optional and scheduled on your device. Choose the days and time in Bonjour, or turn off <strong>Settings → Practice reminders</strong>. You can also disable notifications for Bonjour in your device settings.</p>
+        </section>
+        <section id="storage">
+          <h2><span class="number" aria-hidden="true">04</span>Storage and deletion</h2>
+          <p>Bonjour uses your device’s app storage and operating system protections. Your learning data stays there until you delete it. To remove your practice history, custom lists, review schedules and settings, choose <strong>Settings → Reset all local data</strong> in Bonjour and confirm. You can also clear the app’s storage in Android settings or uninstall the app.</p>
+          <p>Resetting Bonjour leaves your original CSV files, support emails and data already processed by Google unaffected. Google explains its own handling and retention periods in its <a href="https://policies.google.com/privacy">privacy policy</a> and <a href="https://policies.google.com/technologies/retention">data retention policy</a>.</p>
+        </section>
+        <section id="contact">
+          <h2><span class="number" aria-hidden="true">05</span>Support and requests</h2>
+          <p>Email Verba Studios with privacy questions or to request access, correction or deletion of information you sent us. You can also contact us if you believe we’ve received personal information from someone under 13.</p>
+          <p><a class="email" href="mailto:studiosverba@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg>studiosverba@gmail.com</a></p>
+          <p>We use your email address and the details you provide to reply, investigate problems and handle your request. We keep that correspondence only as long as needed for these purposes or to meet legal obligations.</p>
+        </section>
+        <section id="updates">
+          <h2><span class="number" aria-hidden="true">06</span>Policy updates</h2>
+          <p>We’ll publish any changes here and update the effective date at the top of this page.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span>Bonjour · Verba Studios</span>
+    <a class="back" href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a>
+  </footer>
+  <script>
+    const root = document.documentElement;
+    const toggle = document.getElementById('theme');
+    const tint = document.querySelector('meta[name="theme-color"]');
+
+    function showTheme(theme) {
+      root.dataset.theme = theme;
+      toggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+      tint.content = getComputedStyle(root).getPropertyValue('--bg').trim();
+    }
+
+    showTheme(root.dataset.theme);
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      showTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+      try {
+        localStorage.setItem('bonjour-policy-theme', root.dataset.theme);
+      } catch {}
+    });
+
+    const nav = document.querySelector('.outline');
+    const links = Array.from(nav.querySelectorAll('a'));
+    const sections = links.map(link => document.querySelector(link.hash));
+    let active;
+    function markSection() {
+      if (!nav.offsetWidth) return;
+      const past = sections.filter(section => section.getBoundingClientRect().top <= 140);
+      const atEnd = window.scrollY + window.innerHeight >= root.scrollHeight - 2;
+      const link = links[atEnd ? links.length - 1 : Math.max(0, past.length - 1)];
+      if (active !== link) {
+        if (active) active.removeAttribute('aria-current');
+        link.setAttribute('aria-current', 'location');
+        active = link;
+      }
+    }
+    window.addEventListener('scroll', markSection, { passive: true });
+    window.addEventListener('resize', markSection);
+    markSection();
+  </script>
+</body>
+</html>
